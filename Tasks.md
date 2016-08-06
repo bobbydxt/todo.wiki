@@ -17,5 +17,5 @@
 | 3    | P0       | Bobby Dixit |In parallel with Task2| 
 | 4    | P0       | Rishu Goel  | Dependent on Task2|
 | 5    | P2       | Shashank S R| Dependent on Task4|
-| 6    | P0       | Bobby Dixit | Needs login details|
+| 6    | P0       | Bobby Dixit | Dependent on Task2 |
 | 7    | P0       | Rishu Goel, Shashank S R|
